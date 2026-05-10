@@ -1,0 +1,48 @@
+name: aigoncly
+description: "AIGoncy - Marketing Automation API Integrated Mobile App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- INTEGRASI API & DATA ---
+  # Mengelola request ke API teman Anda (GET, POST, PUT, DELETE)
+  http: ^1.2.1
+  
+  # Menyimpan token autentikasi agar sesi tidak hilang saat aplikasi ditutup
+  shared_preferences: ^2.2.3
+
+  # --- STATE MANAGEMENT ---
+  # Mengelola alur data antara API dan UI sesuai standar tugas besar
+  provider: ^6.1.2
+
+  # --- UI & UX (Sesuai Desain Figma) ---
+  # Menggunakan font profesional (Plus Jakarta Sans/Poppins) agar mirip desain asli
+  google_fonts: ^6.2.1
+  
+  # Ikon sosial media untuk Telegram, Instagram, dan Facebook di halaman Schedule
+  font_awesome_flutter: ^10.7.0
+  
+  # Memformat tampilan waktu dan tanggal dari API agar mudah dibaca user
+  intl: ^0.19.0
+
+  # --- FITUR TAMBAHAN ---
+  image_picker: ^1.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # PENTING: Pastikan folder ini sudah Anda buat di root project
+  assets:
+    - assets/images/
